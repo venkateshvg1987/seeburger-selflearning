@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEEBURGER - Self Learning Platform</title>
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- App Container -->
+    <div class="app-container">
+        
+        <!-- Premium Header -->
+        <header class="app-header">
+            <div class="header-logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-title">SEEBURGER</span>
+                    <span class="logo-subtitle">SELF LEARNING</span>
+                </div>
+            </div>
+            
+        </header>
+
+        <!-- Main Dashboard Split Pane Layout -->
+        <main class="app-main">
+            
+            <div class="dashboard-grid">
+                
+                <!-- Panel 1: Left Track Selector & Progress Statistics -->
+                <aside class="dashboard-panel sidebar-nav-panel">
+                    <div class="panel-header">
+                        <h3>Departments</h3>
+                        <p>Choose your target track</p>
+                    </div>
+
+                    <!-- Department Radio Selection -->
+                    <form id="configurator-form" class="track-selector-form" onsubmit="event.preventDefault();">
+                        <div class="dept-selector-card">
+                            <label class="radio-card">
+                                <input type="radio" name="department" value="Consulting" checked>
+                                <div class="radio-card-content">
+                                    <div class="icon-circle purple">
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 7a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                                    </div>
+                                    <div class="radio-details">
+                                        <span class="radio-title">Consulting</span>
+                                        <span class="radio-desc">Adoption & ROI strategy</span>
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+                        
+                        <div class="dept-selector-card">
+                            <label class="radio-card">
+                                <input type="radio" name="department" value="Support">
+                                <div class="radio-card-content">
+                                    <div class="icon-circle pink">
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                                    </div>
+                                    <div class="radio-details">
+                                        <span class="radio-title">Support Operations</span>
+                                        <span class="radio-desc">Troubleshoot, RCA & chat</span>
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+
+                        <div class="dept-selector-card">
+                            <label class="radio-card">
+                                <input type="radio" name="department" value="Product Development">
+                                <div class="radio-card-content">
+                                    <div class="icon-circle indigo">
+                                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+                                    </div>
+                                    <div class="radio-details">
+                                        <span class="radio-title">Product Dev</span>
+                                        <span class="radio-desc">RAG, MCP & Agentic engineering</span>
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+                    </form>
+
+                    <!-- Track Progress Rings and Counters -->
+                    <div class="progress-section-card">
+                        <div class="progress-header">
+                            <h4>Track Progress</h4>
+                        </div>
+                        
+                        <div class="progress-indicator-row">
+                            <div class="progress-radial-wrapper">
+                                <svg class="progress-ring" width="80" height="80">
+                                    <circle class="progress-ring-bg" stroke="rgba(255, 255, 255, 0.05)" stroke-width="6" fill="transparent" r="34" cx="40" cy="40"/>
+                                    <circle id="progress-ring-fill" class="progress-ring-fill" stroke="url(#gradient-purple)" stroke-width="6" fill="transparent" r="34" cx="40" cy="40" stroke-dasharray="213.6" stroke-dashoffset="213.6"/>
+                                    <defs>
+                                        <linearGradient id="gradient-purple" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#06b6d4" />
+                                            <stop offset="50%" stop-color="#a855f7" />
+                                            <stop offset="100%" stop-color="#ec4899" />
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                                <span class="progress-percent" id="progress-text">0%</span>
+                            </div>
+                            
+                            <!-- Stats Counters -->
+                            <div class="stats-counters-column">
+                                <div class="stat-counter-item">
+                                    <span class="stat-value" id="stat-modules">0/0</span>
+                                    <span class="stat-label">Modules Done</span>
+                                </div>
+                                <div class="stat-counter-item">
+                                    <span class="stat-value" id="stat-reading">0/0</span>
+                                    <span class="stat-label">Readings Checked</span>
+                                </div>
+                                <div class="stat-counter-item">
+                                    <span class="stat-value" id="stat-videos">0/0</span>
+                                    <span class="stat-label">Videos Watched</span>
+                                </div>
+                                <div class="stat-counter-item">
+                                    <span class="stat-value" id="stat-podcasts">0/0</span>
+                                    <span class="stat-label">Podcasts Heard</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Panel 2: Center Workspace (Level Tabs, Search, Module List) -->
+                <section class="dashboard-panel workspace-panel">
+                    <!-- Tab Level selectors -->
+                    <div class="level-tabs-container">
+                        <button class="level-tab-btn active" data-level="Beginner">Beginner</button>
+                        <button class="level-tab-btn" data-level="Intermediate">Intermediate</button>
+                        <button class="level-tab-btn" data-level="Expert">Expert</button>
+                    </div>
+
+                    <!-- Search Filter -->
+                    <div class="search-filter-container">
+                        <div class="search-input-wrapper">
+                            <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                            <input type="text" id="search-topics" placeholder="Search curriculum topics or skills...">
+                        </div>
+                    </div>
+
+                    <!-- Dynamic List of Module Cards -->
+                    <div class="modules-list-container" id="modules-list-container">
+                        <!-- Populated dynamically by app.js -->
+                    </div>
+                </section>
+
+                <!-- Panel 3: Right Sandbox (Dynamic Content, Videos, Playlists) -->
+                <section class="dashboard-panel sandbox-panel">
+                    <div class="panel-header border-bottom">
+                        <h3>Learning Sandbox</h3>
+                        <p>Interactive study space & curated sources</p>
+                    </div>
+
+                    <!-- Dynamic Sandbox Detail Panel Content -->
+                    <div id="detail-panel-content" class="detail-panel-wrapper">
+                        <!-- Populated dynamically by app.js -->
+                    </div>
+                </section>
+
+            </div>
+            
+        </main>
+        
+        <!-- Platform Footer -->
+        <footer class="app-footer">
+            <p>&copy; 2026 Seeburger Self Learning. Fully-curated enterprise upskilling curriculum engine. English Core Edition.</p>
+        </footer>
+
+    </div>
+
+
+
+    <!-- Core Javascript Controller -->
+    <script src="app.js"></script>
+</body>
+</html>
