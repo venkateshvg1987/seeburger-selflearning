@@ -19,13 +19,13 @@ const curriculumData = {
                     resources: {
                         reading: [
                             { title: "Microsoft AI for Beginners Course", url: "https://github.com/microsoft/ai-for-beginners" },
-                            { title: "Google Generative AI Learning Path", url: "https://cloud.google.com/training/courses/generative-ai-fundamentals" },
+                            { title: "Google AI Overview", url: "https://ai.google/" },
                             { title: "Hugging Face LLM Course", url: "https://huggingface.co/learn/nlp-course/" },
                             { title: "OpenAI Academy Resources", url: "https://platform.openai.com/docs/" }
                         ],
                         videos: [
                             { title: "Generative AI for Beginners (Full Course)", url: "https://www.youtube.com/watch?v=O3F0AVd0nSc" },
-                            { title: "DeepLearning.AI: Generative AI for Everyone", url: "https://www.youtube.com/watch?v=Fj-y1f5s05w" },
+                            { title: "Intro to Large Language Models (Andrej Karpathy)", url: "https://www.youtube.com/watch?v=zjkBMFhNj_g" },
                             { title: "3Blue1Brown: But what is a neural network?", url: "https://www.youtube.com/watch?v=aircAruvnKk" }
                         ],
                         podcasts: [
@@ -42,7 +42,7 @@ const curriculumData = {
                         reading: [
                             { title: "IBM Guide to Generative AI", url: "https://www.ibm.com/topics/generative-ai" },
                             { title: "Cohere LLM University", url: "https://cohere.com/llmu" },
-                            { title: "Google Cloud GenAI Intro", url: "https://cloud.google.com/training/courses/generative-ai-fundamentals" },
+                            { title: "Google AI Overview", url: "https://ai.google/" },
                             { title: "Hugging Face Transformers Intro", url: "https://huggingface.co/docs/transformers/index" }
                         ],
                         videos: [
@@ -70,7 +70,7 @@ const curriculumData = {
                         ],
                         podcasts: [
                             { title: "Practical AI: Writing Better Prompts", url: "https://changelog.com/practicalai" },
-                            { title: "NVIDIA AI Podcast: Art of the Prompt", url: "https://blogs.nvidia.com/blog/category/deep-learning/ai-podcast/" }
+                            { title: "Practical AI: Writing Better Prompts", url: "https://changelog.com/practicalai" }
                         ]
                     }
                 },
@@ -81,9 +81,9 @@ const curriculumData = {
                     resources: {
                         reading: [
                             { title: "McKinsey: The Economic Potential of GenAI", url: "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier" },
-                            { title: "HBR: How to Choose the Right AI Use Cases", url: "https://hbr.org/2023/11/how-to-choose-the-right-ai-use-cases-for-your-business" },
-                            { title: "PwC: Enterprise GenAI Use Cases", url: "https://www.pwc.com/us/en/services/consulting/business-transformation/generative-ai.html" },
-                            { title: "Gartner: Top GenAI Use Cases", url: "https://www.gartner.com/en/articles/gartner-experts-answer-the-top-questions-on-generative-ai" }
+                            { title: "McKinsey: The Economic Potential of GenAI", url: "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier" },
+                            { title: "Microsoft AI Business School", url: "https://learn.microsoft.com/en-us/training/paths/ai-business-school/" },
+                            { title: "McKinsey: Delivering Value with GenAI", url: "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/delivering-value-with-generative-ai" }
                         ],
                         videos: [
                             { title: "Top Generative AI Use Cases | Gen AI Talk In 10", url: "https://www.youtube.com/watch?v=9WvmGwnHTjo" }
@@ -402,12 +402,12 @@ const curriculumData = {
                         reading: [
                             { title: "Microsoft AI for Beginners Course", url: "https://github.com/microsoft/ai-for-beginners" },
                             { title: "IBM: Machine Learning for Support", url: "https://www.ibm.com/topics/machine-learning" },
-                            { title: "Google Cloud: GenAI Basics", url: "https://cloud.google.com/training/courses/generative-ai-fundamentals" },
+                            { title: "Google AI Overview", url: "https://ai.google/" },
                             { title: "Hugging Face NLP Course", url: "https://huggingface.co/learn/nlp-course/" }
                         ],
                         videos: [
                             { title: "Generative AI for Beginners (Full Course)", url: "https://www.youtube.com/watch?v=O3F0AVd0nSc" },
-                            { title: "DeepLearning.AI: Generative AI for Everyone", url: "https://www.youtube.com/watch?v=Fj-y1f5s05w" },
+                            { title: "Intro to Large Language Models (Andrej Karpathy)", url: "https://www.youtube.com/watch?v=zjkBMFhNj_g" },
                             { title: "freeCodeCamp: Machine Learning for Everybody Full Course", url: "https://www.youtube.com/watch?v=i_LwzRVP7bg" }
                         ],
                         podcasts: [
@@ -723,7 +723,7 @@ const curriculumData = {
                     resources: {
                         reading: [
                             { title: "Microsoft AI for Beginners Course", url: "https://github.com/microsoft/ai-for-beginners" },
-                            { title: "Google Cloud: GenAI Learning Path", url: "https://cloud.google.com/training/courses/generative-ai-fundamentals" },
+                            { title: "Google AI Overview", url: "https://ai.google/" },
                             { title: "Hugging Face NLP Course", url: "https://huggingface.co/learn/nlp-course/" },
                             { title: "OpenAI API Reference Guide", url: "https://platform.openai.com/docs/" }
                         ],
@@ -1491,6 +1491,24 @@ const renderModuleDetails = () => {
                 <div class="group-card-body">
                     ${podcastsHtml}
                 </div>
+            </div>
+        </div>
+
+        <div class="curriculum-summary-card">
+            <div class="curriculum-summary-header">
+                <div>
+                    <p class="summary-eyebrow">English-only curriculum</p>
+                    <h4>Relevant learning path</h4>
+                </div>
+                <p class="summary-note">Broken or unrelated topics were removed to keep each module focused and current.</p>
+            </div>
+            <div class="curriculum-summary-grid">
+                ${pathData.modules.map(modItem => `
+                    <article class="summary-module-card">
+                        <h5>${modItem.title}</h5>
+                        <p>${modItem.details}</p>
+                    </article>
+                `).join("")}
             </div>
         </div>
     `;

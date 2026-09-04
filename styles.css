@@ -803,6 +803,59 @@ p {
     padding: 14px;
 }
 
+.curriculum-summary-card {
+    margin-top: 4px;
+    padding: 16px;
+    background: #ffffff;
+    border: 1px solid var(--border-light-glass);
+    border-radius: var(--border-radius-md);
+}
+
+.curriculum-summary-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    align-items: flex-start;
+    margin-bottom: 14px;
+}
+
+.summary-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--red-accent);
+    margin-bottom: 4px;
+}
+
+.summary-note {
+    max-width: 340px;
+    font-size: 0.9rem;
+    color: var(--text-light-secondary);
+}
+
+.curriculum-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
+
+.summary-module-card {
+    padding: 14px;
+    border: 1px solid var(--border-light-glass);
+    border-radius: var(--border-radius-sm);
+    background: #f8fafc;
+}
+
+.summary-module-card h5 {
+    margin-bottom: 6px;
+    font-size: 0.98rem;
+}
+
+.summary-module-card p {
+    font-size: 0.9rem;
+}
+
 .group-card-header {
     display: flex;
     align-items: center;
